@@ -1,4 +1,3 @@
-## Server Setup
 Let's start by updating our server
 ```bash
 sudo apt update && sudo apt dist-upgrade
