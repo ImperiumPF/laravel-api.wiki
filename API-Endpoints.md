@@ -1,4 +1,3 @@
-# API Routes
 These routes are defined on the routes/api.php file.
 Prefix: /v1/
 
