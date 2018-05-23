@@ -14,7 +14,7 @@ nano .env
 Generate the application and jwt keys
 ```bash
 php artisan key:generate
-php artisan jwt:generate
+php artisan jwt:secret
 ```
 Do the migrations
 ```bash
